@@ -1,0 +1,91 @@
+ /* A simple CSS file to style the Basotho culture home page. */
+
+/* Basic page styling */
+body {
+    font-family: Arial, sans-serif; /* Use a common, easy-to-read font */
+    background-color: #f0f0f0; /* A very light gray background */
+    color: #333; /* Dark gray text for readability */
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Header styling */
+.page-header {
+    background-color: #4b0082;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.main-title {
+    margin: 0;
+    font-size: 2.5em;
+    animation: fadeInDown 5s ease-out infinite;
+}
+.main-nav {
+    background-color: #6a5acd;
+}
+
+.nav-menu {
+    list-style-type: none;
+    margin: 0;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+}
+
+
+.content-container {
+    width: 90%;
+    max-width: 960px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.hero-section, .info-section {
+    padding: 20px 0;
+}
+
+
+
+.hero-image {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border: 3px solid #6a5acd;
+    border-radius: 8px;
+}
+
+
+.page-footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #333;
+    color: white;
+    margin-top: 20px;
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
